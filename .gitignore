@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Secrets and runtime artifacts — NEVER commit these
+agent/storageState.json
+agent/service_account.json
+agent/applications.log
+agent/profile.json
+agent/.env
+agent/cv/*.pdf
+agent/debug_*.png
+
+# Distribution artifacts
+*.zip
+
+# Local environment
+.env

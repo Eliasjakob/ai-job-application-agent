@@ -1,0 +1,6 @@
+# One LinkedIn job URL per line. Lines starting with # are ignored.
+# Leave this file empty (or only comments) to use search-based discovery
+# via SEARCH_KEYWORDS / SEARCH_LOCATION in config.py.
+#
+# Example:
+# https://www.linkedin.com/jobs/view/3812345678/

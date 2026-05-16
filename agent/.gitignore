@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated at runtime — do NOT commit these.
+storageState.json
+applications.log
+service_account.json
+cv/*.pdf
+profile.json
+debug_*.png
+.env

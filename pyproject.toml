@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-easy-apply-agent"
+version = "0.1.0"
+description = "AI-powered LinkedIn Easy Apply agent built with Playwright — workshop edition with full docs and tests."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Elias Mahesh Jakob" }
+]
+keywords = ["linkedin", "playwright", "automation", "agent", "workshop", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "playwright>=1.48",
+    "gspread>=6.0",
+    "google-auth>=2.30",
+    "pypdf>=4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.5",
+    "black>=24.0",
+]
+
+[project.urls]
+Repository = "https://github.com/Eliasjakob/ai-job-application-agent"
+Documentation = "https://github.com/Eliasjakob/ai-job-application-agent#readme"
+Issues = "https://github.com/Eliasjakob/ai-job-application-agent/issues"
+
+[tool.setuptools]
+packages = ["agent"]
+package-dir = { agent = "agent" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+extend-exclude = ["tests/fixtures", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "C4"]
+ignore = [
+    "E501",  # line-length is handled by black; ruff still warns on comments
+    "B008",  # function calls in argument defaults (common with Path(__file__))
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py39", "py310", "py311", "py312"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+addopts = "-v --tb=short"

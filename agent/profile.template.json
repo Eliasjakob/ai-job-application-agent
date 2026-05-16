@@ -1,0 +1,61 @@
+{
+  "first_name": "YOUR_FIRST_NAME",
+  "last_name": "YOUR_LAST_NAME",
+  "full_name": "YOUR_FULL_NAME",
+  "email": "YOUR_LINKEDIN_EMAIL@example.com",
+  "phone": "+491234567890",
+  "phone_country_label": "Deutschland (+49)",
+  "phone_local": "1234567890",
+  "address": "Your Street 1",
+  "city": "Your City",
+  "postal_code": "12345",
+  "country": "Deutschland",
+  "salary_expectation": "70000",
+  "notice_period_months": "3",
+  "work_authorization_de": "Ja",
+  "years_of_experience": "5",
+  "default_years_of_experience": "5",
+  "language_de": "Muttersprache oder zweisprachig",
+  "language_de_alternatives": [
+    "Native or bilingual proficiency",
+    "Native or Bilingual",
+    "Muttersprachler",
+    "Native",
+    "Mother tongue",
+    "Fluent"
+  ],
+  "language_en": "Verhandlungssicher",
+  "language_en_alternatives": [
+    "Full professional proficiency",
+    "Professional working proficiency",
+    "Fluent",
+    "Verhandlungssicher",
+    "Gut",
+    "Good"
+  ],
+  "willing_to_relocate": "Ja",
+  "remote_work_ok": "Ja",
+  "willing_to_travel": "Ja",
+  "has_driver_license": "Ja",
+  "earliest_start_date": "Sofort",
+  "earliest_start_date_en": "Immediately",
+  "available_immediately": "Ja",
+  "currently_employed": "Ja",
+  "skills_known": [
+    "agile", "scrum",
+    "consulting", "strategy",
+    "python", "sql",
+    "excel", "powerpoint", "microsoft office",
+    "project management"
+  ],
+  "skills_years": {
+    "agile": "5",
+    "scrum": "5",
+    "consulting": "5",
+    "python": "3",
+    "sql": "3",
+    "excel": "8",
+    "microsoft office": "8",
+    "project management": "5"
+  }
+}
